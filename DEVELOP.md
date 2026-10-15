@@ -15,7 +15,7 @@ npm run example:dev
 
 - 開発中は .d.ts と sourceMap 付の ESModule としてトランスパイル。./dist/dev/以下に出る。
 - 公開版は ESModule interop と.d.ts 付の CommonJS としてトランスパイル (他 skipLibCheck: true でライブラリの型チェックをスキップ)。./dist/prod/以下に出る。
-- ./dist/dev/の方は`__tests__`がある分、1 個レベルが深い (./dist/prod と比較してみて)
+- ./dist/dev/の方は`test`がある分、1 個レベルが深い (./dist/prod と比較してみて)
 
 ## このパッケージを作った手順
 
@@ -24,7 +24,7 @@ npm run example:dev
 1. `npm i -D typescript @types/node`
 1. `npx tsc --init`で出来た tsconfig.json を修正
 1. `./src`ディレクトリの下にモジュール書く。JSDoc も書く。様々な理由でプロジェクトのルートには書かないほうがいい(example/prod-ts 直下に index.ts 書いて気が付いた)。
-1. `./__tests__`の下にテストコードを書く。`node:test`と`node:assert/strict`を使う。
+1. `./test`の下にテストコードを書く。`node:test`と`node:assert/strict`を使う。
 1. package.json を整える。
 1. 余裕があったら example コードを書く
 
@@ -34,7 +34,7 @@ npm run example:dev
 
 1. `npm run watch`
 1. `./src/`の下で Typescript を書く。
-1. `./__tests__/`にテストコードを書く。
+1. `./test/`にテストコードを書く。
 1. テスト時は watch を止めてから`npm test`を実行する。`./dist/dev`に再度トランスパイルしてテストを実行する。
 1. ときおり`npm run example:dev`で`./example/dev/index.mjs`を実行する。
 

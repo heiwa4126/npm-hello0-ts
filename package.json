@@ -25,7 +25,7 @@
 	"scripts": {
 		"example:dev": "tsc && node ./example/dev/index.mjs",
 		"watch": "tsc -w",
-		"test": "npm run build:dev && node --test ./dist/dev/__tests__",
+		"test": "npm run build:dev && node --test ./dist/dev/test",
 		"build:dev": "rm -rf ./dist/dev && tsc",
 		"build": "rm -rf ./dist/prod && tsc --project tsconfig.prod.json",
 		"example:cjs": "node ./example/prod/index.cjs",

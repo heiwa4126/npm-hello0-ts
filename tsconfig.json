@@ -9,6 +9,6 @@
 		"types": ["node"],
 		"outDir": "./dist/dev"
 	},
-	"include": ["src/**/*", "__tests__/**/*"],
+	"include": ["src/**/*", "test/**/*"],
 	"exclude": ["node_modules", "**/*.spec.ts"]
 }
