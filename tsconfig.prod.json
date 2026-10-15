@@ -3,6 +3,8 @@
 	"compilerOptions": {
 		"target": "ESNext",
 		"module": "CommonJS",
+		"allowImportingTsExtensions": true,
+		"rewriteRelativeImportExtensions": true,
 		"strict": true,
 		"declaration": true,
 		"sourceMap": false,

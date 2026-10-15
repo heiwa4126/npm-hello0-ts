@@ -30,12 +30,12 @@ npm run example:dev
 
 ## 開発する手順
 
-`npm test`にはNode.js 18以降が必要。
+`npm test`にはTypeScriptの型除去機能を使うためNode.js 22.6以降が必要。
 
 1. `npm run watch`
 1. `./src/`の下で Typescript を書く。
 1. `./test/`にテストコードを書く。
-1. テスト時は watch を止めてから`npm test`を実行する。`./dist/dev`に再度トランスパイルしてテストを実行する。
+1. `npm test`でNode.jsの組み込みTypeScript型除去を使い、テストを直接実行する。
 1. ときおり`npm run example:dev`で`./example/dev/index.mjs`を実行する。
 
 以上を繰り返す。おおむね新しいバージョンができたな、と思ったら

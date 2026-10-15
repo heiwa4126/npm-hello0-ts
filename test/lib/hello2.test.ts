@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { beforeEach, describe, it } from "node:test";
-import { Hello2 } from "../../src/lib/hello2";
+import { Hello2 } from "../../src/lib/hello2.ts";
 
 describe("Hello2", () => {
 	let hello2: Hello2;

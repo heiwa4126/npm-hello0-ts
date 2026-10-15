@@ -3,6 +3,8 @@
 	"compilerOptions": {
 		"target": "ESNext",
 		"module": "NodeNext",
+		"allowImportingTsExtensions": true,
+		"rewriteRelativeImportExtensions": true,
 		"declaration": true,
 		"sourceMap": true,
 		"skipLibCheck": false,
