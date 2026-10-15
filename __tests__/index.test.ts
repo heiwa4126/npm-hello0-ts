@@ -1,11 +1,11 @@
-/// <reference types="jest" />
-
+import assert from "node:assert/strict";
+import { beforeEach, describe, it } from "node:test";
 import { hello, Hello2 } from "../src/index";
 
 describe("hello", () => {
 	it("should return 'hello'", () => {
 		const result = hello();
-		expect(result).toBe("hello");
+		assert.equal(result, "hello");
 	});
 });
 
@@ -18,6 +18,6 @@ describe("Hello2", () => {
 
 	it("should return the correct greeting", () => {
 		const result = hello2.hello();
-		expect(result).toBe("hello, Dolly");
+		assert.equal(result, "hello, Dolly");
 	});
 });

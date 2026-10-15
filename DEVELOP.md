@@ -21,20 +21,21 @@ npm run example:dev
 
 1. 作業ディレクトリ作る。`mkdir hello0-ts && cd hello0-ts`
 1. `npm init -y`する
-1. `npm i -D typescript @types/node jest @types/jest`
+1. `npm i -D typescript @types/node`
 1. `npx tsc --init`で出来た tsconfig.json を修正
-1. `npx jest --init`で出来た jest.config.js を修正
 1. `./src`ディレクトリの下にモジュール書く。JSDoc も書く。様々な理由でプロジェクトのルートには書かないほうがいい(example/prod-ts 直下に index.ts 書いて気が付いた)。
-1. `./__tests__`の下にテストコード書く。今回は jest で。
+1. `./__tests__`の下にテストコードを書く。`node:test`と`node:assert/strict`を使う。
 1. package.json を整える。
 1. 余裕があったら example コードを書く
 
 ## 開発する手順
 
+`npm test`にはNode.js 18以降が必要。
+
 1. `npm run watch`
 1. `./src/`の下で Typescript を書く。
 1. `./__tests__/`にテストコードを書く。
-1. watch が`./dist/dev`の下に`src/`と`__tests__/`を自動でトランスパイルしている。watch にエラーが出ていないなら`npm run test`でテストを実行する。
+1. テスト時は watch を止めてから`npm test`を実行する。`./dist/dev`に再度トランスパイルしてテストを実行する。
 1. ときおり`npm run example:dev`で`./example/dev/index.mjs`を実行する。
 
 以上を繰り返す。おおむね新しいバージョンができたな、と思ったら
