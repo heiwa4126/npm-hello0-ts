@@ -34,7 +34,8 @@
 		"example:ts": "cd ./example/prod-ts && npm run start",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@types/node": "~26.6.6",
